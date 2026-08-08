@@ -1,0 +1,16 @@
+metric,statistic,llm_no_rag,rag_direct,rag_mp
+answer_correctness,mean,0.447,0.763,0.855
+answer_correctness,median,0.442,0.777,0.884
+answer_correctness,sd,0.151,0.097,0.139
+faithfulness,mean,,0.947,0.960
+faithfulness,median,,1.000,1.000
+faithfulness,sd,,0.094,0.062
+answer_relevancy,mean,0.905,0.895,0.887
+answer_relevancy,median,0.900,0.888,0.898
+answer_relevancy,sd,0.041,0.046,0.075
+context_recall,mean,,0.944,0.969
+context_recall,median,,1.000,1.000
+context_recall,sd,,0.121,0.067
+context_precision,mean,,0.813,0.837
+context_precision,median,,0.845,0.906
+context_precision,sd,,0.185,0.203

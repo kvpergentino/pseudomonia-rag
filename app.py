@@ -1,5 +1,15 @@
+"""
+PseudomonIA - RAG-based decision support for antimicrobial prescribing.
+
+Streamlit front-end for the RAG prototype. Answers are grounded in the WHO AWaRe
+(Access, Watch, Reserve) antibiotic book, served from a managed Qdrant Cloud
+collection. This app implements the RAG-Direct architecture (direct vector
+similarity search).
+
+Credentials are read from Streamlit secrets (see .streamlit/secrets.toml.example).
+"""
+
 import streamlit as st
-import os
 from langchain_google_genai import GoogleGenerativeAIEmbeddings, ChatGoogleGenerativeAI
 from langchain_qdrant import Qdrant
 from qdrant_client import QdrantClient
@@ -7,80 +17,90 @@ from langchain.prompts import PromptTemplate
 from langchain.schema.runnable import RunnablePassthrough
 from langchain.schema.output_parser import StrOutputParser
 
+# --------------------------------------------------------------------------- #
+# Configuration                                                               #
+# --------------------------------------------------------------------------- #
+EMBEDDING_MODEL = "models/embedding-001"      # 768-dimensional embeddings
+LLM_MODEL = "gemini-2.0-flash"                # base LLM
+LLM_TEMPERATURE = 0.2                         # low temperature for factual consistency
+COLLECTION_NAME = "chatbot_antimicrobianos_v1"
+K_RETRIEVER = 10                              # top-k chunks retrieved (RAG-Direct)
 
-# FUNÇÕES E CONFIGURAÇÕES DO BACKEND
+# Prompt kept in Portuguese, as in the original study (knowledge base and answers are in PT).
+# English translation of the instruction, for reference:
+#   "You are an AI assistant specialized in antimicrobial prescribing for physicians. Answer
+#    clearly, concisely and accurately, based EXCLUSIVELY on the context provided. Structure
+#    your answer in bullet points. If the information is not in the context, reply exactly:
+#    'The information needed was not found in the knowledge base.' Do not add anything not
+#    explicitly in the context. At the end, cite the source if available."
+SYSTEM_PROMPT = """
+Você é um assistente de IA especializado em fornecer informações sobre a prescrição de
+antimicrobianos para médicos. Responda de forma clara, concisa e precisa, baseando-se
+EXCLUSIVAMENTE no contexto fornecido. Estruture sua resposta em tópicos para facilitar a
+leitura.
 
-# Usamos o cache do streamlit para carregar os modelos e clientes
+Se a informação necessária não estiver no contexto, responda exatamente: "A informação para
+responder a esta pergunta não foi encontrada na base de dados."
+
+Não adicione nenhuma informação que não esteja explicitamente no contexto. Ao final, cite a
+fonte da informação se ela estiver disponível no contexto.
+
+Contexto:
+{context}
+
+Pergunta do Usuário:
+{question}
+
+Resposta do Assistente:
+"""
+
+
+# --------------------------------------------------------------------------- #
+# Backend                                                                     #
+# --------------------------------------------------------------------------- #
 @st.cache_resource
-def carregar_recursos():
-    """
-    Carrega os recursos essenciais (chaves de API, modelos de IA)
-    que não mudam entre as execuções.
-    """
-    # st.secrets para o deploy no streamlit community cloud
-    try:
-        # Tenta pegar dos segredos do streamlit
-        google_api_key = st.secrets["GOOGLE_API_KEY"]
-        qdrant_url = st.secrets["QDRANT_URL"]
-        qdrant_api_key = st.secrets["QDRANT_API_KEY"]
-    except Exception:
-        # Fallback para userdata do colab
-        from google.colab import userdata
-        google_api_key = userdata.get('GOOGLE_API_KEY')
-        qdrant_url = userdata.get('QDRANT_URL')
-        qdrant_api_key = userdata.get('QDRANT_API_KEY')
+def load_resources():
+    """Load API keys, embedding/LLM models and the Qdrant client once per session."""
+    google_api_key = st.secrets["GOOGLE_API_KEY"]
+    qdrant_url = st.secrets["QDRANT_URL"]
+    qdrant_api_key = st.secrets["QDRANT_API_KEY"]
 
-    # Inicializa os modelos com a chave carregada
     embeddings_model = GoogleGenerativeAIEmbeddings(
-        model="models/embedding-001",
-        google_api_key=google_api_key
+        model=EMBEDDING_MODEL,
+        google_api_key=google_api_key,
     )
     llm_model = ChatGoogleGenerativeAI(
-        model="gemini-1.5-flash",
-        temperature=0.2,
-        google_api_key=google_api_key
+        model=LLM_MODEL,
+        temperature=LLM_TEMPERATURE,
+        google_api_key=google_api_key,
     )
     qdrant_client = QdrantClient(url=qdrant_url, api_key=qdrant_api_key)
 
     return embeddings_model, llm_model, qdrant_client
 
-def formatar_documentos(docs):
-    """
-    Formata a lista de documentos recuperados para serem inseridos no prompt.
-    """
-    return "\n\n".join(f"Fonte: {doc.metadata.get('fonte', 'N/A')}\nConteúdo: {doc.page_content}" for doc in docs)
+
+def format_documents(docs):
+    """Concatenate retrieved documents (with their source) for the prompt."""
+    # Labels in Portuguese to match the prompt (Fonte = Source, Conteudo = Content).
+    return "\n\n".join(
+        f"Fonte: {doc.metadata.get('fonte', 'N/A')}\nConteúdo: {doc.page_content}"
+        for doc in docs
+    )
+
 
 @st.cache_resource
-def criar_pipeline_rag(_qdrant_client, _embeddings_model, _llm_model, collection_name="chatbot_antimicrobianos_v1", k_retriever=3):
-    """
-    Cria e retorna o pipeline RAG completo usando os recursos já carregados.
-    O decorator _qdrant_client garante que o pipeline seja criado apenas uma vez.
-    """
+def build_rag_pipeline(_qdrant_client, _embeddings_model, _llm_model):
+    """Build the RAG-Direct chain: retrieve -> prompt -> LLM -> parse."""
     vector_store = Qdrant(
         client=_qdrant_client,
-        collection_name=collection_name,
+        collection_name=COLLECTION_NAME,
         embeddings=_embeddings_model,
     )
-    retriever = vector_store.as_retriever(search_kwargs={"k": k_retriever})
-
-    template = """
-    Você é um assistente de IA especializado em fornecer informações sobre a prescrição de antimicrobianos para médicos.
-    Sua tarefa é responder à pergunta do usuário de forma clara, concisa e precisa, baseando-se EXCLUSIVAMENTE no contexto fornecido. Estruture sua resposta em tópicos para facilitar a compreensão do usuário.
-    Se a informação necessária para responder à pergunta não estiver no contexto, responda exatamente: "A informação para responder a esta pergunta não foi encontrada na base de dados."
-    Não adicione nenhuma informação que não esteja explicitamente no texto de contexto. Ao final da sua resposta completa, cite a fonte da informação se ela estiver disponível no contexto.
-
-    Contexto:
-    {context}
-
-    Pergunta do Usuário:
-    {question}
-
-    Resposta do Assistente:
-    """
-    prompt = PromptTemplate(template=template, input_variables=["context", "question"])
+    retriever = vector_store.as_retriever(search_kwargs={"k": K_RETRIEVER})
+    prompt = PromptTemplate(template=SYSTEM_PROMPT, input_variables=["context", "question"])
 
     rag_chain = (
-        {"context": retriever | formatar_documentos, "question": RunnablePassthrough()}
+        {"context": retriever | format_documents, "question": RunnablePassthrough()}
         | prompt
         | _llm_model
         | StrOutputParser()
@@ -88,45 +108,44 @@ def criar_pipeline_rag(_qdrant_client, _embeddings_model, _llm_model, collection
     return rag_chain
 
 
-# INTERFACE DO USUÁRIO - STREAMLIT
-
-
-# Título da aplicação
-st.set_page_config(page_title="PseudomonIA", page_icon="🦠") # Um apelido carinhoso #teamPseudomonas
+# --------------------------------------------------------------------------- #
+# UI                                                                          #
+# --------------------------------------------------------------------------- #
+st.set_page_config(page_title="PseudomonIA", page_icon="🦠")
 st.title("🦠 PseudomonIA: Suporte à Prescrição de Antimicrobianos")
-st.info('Este chatbot foi desenvolvido como um projeto acadêmico e utiliza a arquitetura RAG para responder perguntas acerca do tratamento de infeções com base em uma fonte de conhecimento específica, neste caso, o "The WHO AWaRe (Access, Watch, Reserve) antibiotic book" da Ogrnização Mundial da Saúde. As respostas não substituem o julgamento clínico.')
+st.info(
+    'Este chatbot foi desenvolvido como um projeto acadêmico e utiliza a '
+    'arquitetura RAG para responder perguntas sobre o tratamento de infecções '
+    'com base em uma fonte de conhecimento específica: o "The WHO AWaRe (Access, '
+    'Watch, Reserve) antibiotic book" da Organização Mundial da Saúde. '
+    'As respostas não substituem o julgamento clínico.'
+)
 
-# Carrega os recursos uma única vez
 try:
-    embeddings, llm, qdrant_client = carregar_recursos()
-    
-    # Cria o pipeline uma única vez
-    rag_chain = criar_pipeline_rag(qdrant_client, embeddings, llm)
+    embeddings, llm, qdrant_client = load_resources()
+    rag_chain = build_rag_pipeline(qdrant_client, embeddings, llm)
 
-    # Inicializa o histórico do chat
     if "messages" not in st.session_state:
         st.session_state.messages = []
 
-    # Exibe as mensagens do histórico
     for message in st.session_state.messages:
         with st.chat_message(message["role"]):
             st.markdown(message["content"])
 
-    # Input do usuário
-    if prompt_usuario := st.chat_input("Qual sua dúvida sobre prescrição de antimicrobianos?"):
-        # Adiciona a mensagem do usuário ao histórico e exibe
-        st.session_state.messages.append({"role": "user", "content": prompt_usuario})
+    if user_prompt := st.chat_input("Qual sua dúvida sobre prescrição de antimicrobianos?"):
+        st.session_state.messages.append({"role": "user", "content": user_prompt})
         with st.chat_message("user"):
-            st.markdown(prompt_usuario)
+            st.markdown(user_prompt)
 
-        # Gera e exibe a resposta do chatbot
         with st.chat_message("assistant"):
             with st.spinner("Analisando a base de conhecimento..."):
-                resposta = rag_chain.invoke(prompt_usuario)
-                st.markdown(resposta)
-        
-        # Adiciona a resposta do assistente ao histórico
-        st.session_state.messages.append({"role": "assistant", "content": resposta})
+                answer = rag_chain.invoke(user_prompt)
+                st.markdown(answer)
+
+        st.session_state.messages.append({"role": "assistant", "content": answer})
 
 except Exception as e:
-    st.error(f"Ocorreu um erro ao carregar a aplicação: {e}. Verifique as chaves de API e a configuração.")
+    st.error(
+        f"Ocorreu um erro ao carregar a aplicação: {e}. "
+        "Verifique as chaves de API (.streamlit/secrets.toml) e a configuração."
+    )

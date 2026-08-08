@@ -1,0 +1,402 @@
+[
+  {
+    "question": "Qual a dose padrão de Amicacina para adultos e que cuidados de monitoramento são cruciais durante o tratamento?",
+    "ground_truth_answer": "A dose padrão de Amicacina para adultos com função renal normal é de 15 mg/kg por dia, administrada em dose única intravenosa. É crucial monitorar os níveis séricos do medicamento para prevenir toxicidade nos ouvidos (ototoxicidade) e nos rins (nefrotoxicidade), especialmente em tratamentos que se estendem por mais de 7-10 dias.",
+    "ground_truth_contexts": [
+      "A dose padrão de Amicacina para adultos com função renal normal é de 15 mg/kg por dia, administrada como uma única dose intravenosa.",
+      "O monitoramento dos níveis séricos de Amicacina é crucial para evitar ototoxicidade e nefrotoxicidade, especialmente em tratamentos prolongados (geralmente mais de 7-10 dias)."
+    ]
+  },
+  {
+    "question": "Descreva o manejo da sepse em adultos, incluindo sua definição, abordagem terapêutica inicial e a importância do uso criterioso de exames e antimicrobianos.",
+    "ground_truth_answer": "A sepse é uma disfunção orgânica potencialmente fatal causada por uma resposta desregulada do hospedeiro à infecção. O tratamento antibiótico deve ser iniciado o mais rápido possível na suspeita da condição, sem que seja atrasado pela realização de testes diagnósticos ou exames de imagem. Adicionalmente, é fundamental que o tratamento antibiótico seja reavaliado regularmente para uma possível simplificação ou interrupção.",
+    "ground_truth_contexts": [
+      "Abordando as mensagens chave sobre Sepse e Choque Séptico no contexto de seu manejo em adultos, é fundamental entender que a sepse é uma condição aguda com risco de vida, caracterizada por disfunção orgânica devido a uma resposta desregulada do hospedeiro à infecção, sendo o choque séptico sua forma mais grave e com alta mortalidade. Os sinais e sintomas são geralmente inespecificos, e a presença de quaisquer sinais de perigo de doença grave deve ser sempre avaliada para guiar o manejo clinico.",
+      "O tratamento antibiótico deve ser iniciado o mais rápido possivel na suspeita de sepse, mas é crucial usar o termo \"sepse\" com cuidado, pois nem toda infecção se qualifica como tal. Adicionalmente, testes diagnósticos e exames de imagem não devem atrasar o tratamento e devem ser guiados pelo sitio suspeito da infecção, com o tratamento antibiótico sendo reavaliado regularmente para possivel simplificação ou interrupção."
+    ]
+  },
+  {
+    "question": "Qual a recomendação de dosagem, incluindo a dose de ataque, para Polimixina B e Colistina em adultos, e quais as principais toxicidades associadas a estes fármacos?",
+    "ground_truth_answer": "Para as polimixinas, o uso de dose de ataque é mandatório. Para a Polimixina B em adultos, a dose de ataque é de 2,5 mg/kg, seguida por 1,5 mg/kg/dose a cada 12 horas. Para a Colistina, a dose de ataque é de 300 mg de atividade base de colistina (CBA), seguida por 150 mg de CBA a cada 12 horas. As principais toxicidades são a nefrotoxicidade e a neurotoxicidade, que são dose-dependentes e, na maioria dos casos, reversíveis após a interrupção do tratamento.",
+    "ground_truth_contexts": [
+      "As polimixinas, como a Colistina e a Polimixina B, são conhecidas por sua alta toxicidade, principalmente nefrotoxicidade e neurotoxicidade. Seus efeitos adversos são dose-dependentes e, na maioria dos casos, reversíveis após a interrupção do tratamento.",
+      "É mandatório o uso de dose de ataque para as polimixinas para atingir rapidamente concentrações terapêuticas. Para Polimixina B em adultos, a dose de ataque é 2,5 mg/kg seguida por 1.5 mg/kg/dose a cada 12h. Para Colistina, a dose de ataque é 300 mg de atividade base de colistina (CBA), seguida por 150 mg de CBA a cada 12h. Extrema atenção é necessária para evitar erros de dosagem devido às diferentes unidades de medida (mg, UI, CВА)."
+    ]
+  },
+  {
+    "question": "Qual é a dosagem recomendada de Meropenem para adultos, incluindo para casos de meningite, e quais são os efeitos adversos mais comuns e os fatores de risco para convulsões?",
+    "ground_truth_answer": "A dose de Meropenem para adultos é de 1 a 2 g a cada 8 horas, via intravenosa. Para infecções do sistema nervoso central, como meningite, a dose é de 2 g a cada 8 horas. Os efeitos adversos mais comuns são reações no local da injeção, diarreia, náuseas e vômitos. Convulsões são raras, mas o risco aumenta em pacientes com histórico de doenças do SNC ou disfunção renal.",
+    "ground_truth_contexts": [
+      "A dose de meropenem em adultos é de 1-2 g a cada 8 horas, administrada por via intravenosa. Para infecções do sistema nervoso central, como meningite, a dose recomendada é de 2 g a cada 8 horas.",
+      "Os efeitos adversos mais comuns do meropenem incluem reações no local da injeção, diarreia, náuseas e vômitos. Embora raras, podem ocorrer convulsões, sendo o risco maior em pacientes com histórico de doenças do SNC ou disfunção renal."
+    ]
+  },
+  {
+    "question": "Qual o espectro de ação da Ceftriaxona, incluindo os patógenos contra os quais ela não tem atividade, e qual a sua posologia usual em adultos?",
+    "ground_truth_answer": "A Ceftriaxona é uma cefalosporina de terceira geração com amplo espectro contra bactérias Gram-positivas e Gram-negativas, útil para infecções comunitárias graves. Ela não possui atividade contra Enterococcus, Listeria e Pseudomonas aeruginosa. A dose usual para adultos é de 1 a 2 g uma vez ao dia (IV ou IM), podendo ser aumentada para 4 g diários (divididos em duas administrações) em infecções graves.",
+    "ground_truth_contexts": [
+      "A Ceftriaxona é uma cefalosporina de terceira geração com amplo espectro de ação contra bactérias Gram-positivas e Gram-negativas, sendo particularmente útil em infecções comunitárias graves. No entanto, não possui atividade contra Enterococcus, Listeria e Pseudomonas aeruginosa.",
+      "A dose usual de Ceftriaxona para adultos é de 1-2 g uma vez ao dia, por via intravenosa ou intramuscular. Em infecções graves ou causadas por organismos menos suscetíveis, a dose pode ser aumentada para 4 g diários, divididos em duas administrações."
+    ]
+  },
+  {
+    "question": "Quais são as principais indicações da Ciprofloxacina e em que populações de pacientes seu uso deve ser evitado ou monitorado de perto devido a riscos específicos?",
+    "ground_truth_answer": "A Ciprofloxacina é indicada para infecções do trato urinário complicadas, prostatite bacteriana crônica e certas infecções intra-abdominais, além de ser uma opção para antraz por inalação. Seu uso deve ser evitado em pacientes com miastenia gravis. O risco aumentado de tendinite e ruptura de tendão exige cautela, especialmente em idosos e em pacientes que usam corticosteroides.",
+    "ground_truth_contexts": [
+      "A Ciprofloxacina, uma fluoroquinolona, é indicada para o tratamento de infecções do trato urinário complicadas, prostatite bacteriana crônica e certas infecções intra-abdominais. Também é uma opção para o tratamento de antraz por inalação.",
+      "O uso de Ciprofloxacina deve ser evitado em pacientes com histórico de miastenia gravis, pois pode exacerbar a fraqueza muscular. Além disso, está associada a um risco aumentado de tendinite e ruptura de tendão, especialmente em idosos e em pacientes que utilizam corticosteroides concomitantemente."
+    ]
+  },
+  {
+    "question": "Contra quais patógenos a Linezolida é eficaz e qual é a principal toxicidade que requer monitoramento em tratamentos prolongados?",
+    "ground_truth_answer": "A Linezolida é um antibiótico eficaz contra bactérias Gram-positivas resistentes, como Staphylococcus aureus resistente à meticilina (MRSA) e Enterococcus resistente à vancomicina (VRE). Em tratamentos com duração superior a 14 dias, a principal toxicidade é a mielossupressão (trombocitopenia, anemia, leucopenia), sendo essencial o monitoramento semanal do hemograma completo.",
+    "ground_truth_contexts": [
+      "A Linezolida é um antibiótico da classe das oxazolidinonas, eficaz contra uma variedade de bactérias Gram-positivas resistentes, incluindo Staphylococcus aureus resistente à meticilina (MRSA) e Enterococcus resistente à vancomicina (VRE).",
+      "O principal efeito adverso associado ao uso prolongado de Linezolida (mais de 14 dias) é a mielossupressão, que pode se manifestar como trombocitopenia, anemia ou leucopenia. Portanto, é essencial o monitoramento semanal do hemograma completo durante o tratamento."
+    ]
+  },
+  {
+    "question": "Qual a diferença no alvo terapêutico do nível de vale da Vancomicina para infecções graves em comparação com infecções menos graves, como as de pele?",
+    "ground_truth_answer": "Para infecções graves como pneumonia ou endocardite, o nível de vale alvo da Vancomicina é de 15-20 mcg/mL para garantir eficácia. Em contrapartida, para infecções menos graves, como as de pele e partes moles, um alvo de 10-15 mcg/mL é geralmente adequado, oferecendo um menor risco de nefrotoxicidade.",
+    "ground_truth_contexts": [
+      "O monitoramento terapêutico da Vancomicina é fundamental para garantir a eficácia e minimizar o risco de nefrotoxicidade. O alvo terapêutico para o nível sério mínimo (vale) em infecções graves, como pneumonia ou endocardite, é de 15-20 mcg/mL.",
+      "Para infecções menos graves, como infecções de pele e partes moles não complicadas, um nível de vale de Vancomicina de 10-15 mcg/mL é geralmente considerado adequado e associa-se a menor risco de toxicidade renal."
+    ]
+  },
+  {
+    "question": "Em que situações o risco de convulsão associado ao Meropenem é maior e como a dose deve ser ajustada em pacientes com disfunção renal moderada (clearance de 26-50 mL/min)?",
+    "ground_truth_answer": "O risco de convulsão com Meropenem é maior em pacientes com histórico de doenças do sistema nervoso central ou com disfunção renal. Em pacientes com disfunção renal moderada, especificamente com um clearance de creatinina entre 26-50 mL/min, a dose padrão deve ser administrada com um intervalo estendido para cada 12 horas.",
+    "ground_truth_contexts": [
+      "Embora raras, podem ocorrer convulsões com o uso de Meropenem, sendo o risco maior em pacientes com histórico de doenças do SNC ou disfunção renal.",
+      "O ajuste de dose do Meropenem é mandatório em pacientes com disfunção renal. Para um clearance de creatinina entre 26-50 mL/min, a dose padrão deve ser administrada a cada 12 horas. Para clearance entre 10-25 mL/min, administra-se metade da dose padrão a cada 12 horas."
+    ]
+  },
+  {
+    "question": "Para quais infecções graves por Gram-positivos a Daptomicina é indicada e por que ela é contraindicada no tratamento de pneumonia?",
+    "ground_truth_answer": "A Daptomicina é indicada para infecções de corrente sanguínea e endocardite direita causadas por bactérias Gram-positivas resistentes como MRSA e VRE. Ela é contraindicada e ineficaz no tratamento de pneumonia porque é inativada pelo surfactante presente nos pulmões.",
+    "ground_truth_contexts": [
+      "A Daptomicina é um lipopeptídeo cíclico com potente atividade bactericida contra bactérias Gram-positivas resistentes, incluindo MRSA e VRE. É uma opção terapêutica para infecções de corrente sanguínea e endocardite direita.",
+      "A Daptomicina não deve ser usada para o tratamento de pneumonia. Ela é inativada pelo surfactante pulmonar, o que a torna clinicamente ineficaz para infecções no espaço alveolar."
+    ]
+  },
+  {
+    "question": "Qual a principal limitação no espectro de ação do Ertapenem em comparação com outros carbapenêmicos como o Meropenem, e para qual tipo de infecção ele é uma boa escolha?",
+    "ground_truth_answer": "A principal limitação do Ertapenem é sua falta de atividade contra patógenos não fermentadores, como Pseudomonas aeruginosa e Acinetobacter spp. Ele é uma boa escolha para o tratamento de infecções intra-abdominais adquiridas na comunidade devido à sua excelente cobertura de Enterobacterales e anaeróbios.",
+    "ground_truth_contexts": [
+      "O Ertapenem distingue-se de outros carbapenêmicos por não possuir atividade confiável contra Pseudomonas aeruginosa e Acinetobacter spp.",
+      "Devido à sua cobertura robusta contra Enterobacterales (incluindo produtores de ESBL) e bactérias anaeróbias, o Ertapenem é frequentemente utilizado no tratamento de infecções intra-abdominais de origem comunitária."
+    ]
+  },
+  {
+    "question": "Por que a administração de Vancomicina por via oral é utilizada e em que cenário clínico essa via de administração é ineficaz?",
+    "ground_truth_answer": "A Vancomicina oral é utilizada exclusivamente para o tratamento da colite por Clostridioides difficile, pois o fármaco não é absorvido no trato gastrointestinal, atingindo altas concentrações no cólon. Por essa mesma razão, a administração oral é completamente ineficaz para o tratamento de qualquer infecção sistêmica.",
+    "ground_truth_contexts": [
+      "A Vancomicina administrada por via oral não possui absorção sistêmica significativa. Sua ação fica restrita ao lúmen intestinal, sendo a terapia de escolha para infecções por Clostridioides difficile.",
+      "Devido à sua baixíssima biodisponibilidade oral, a Vancomicina nunca deve ser usada por esta via para tratar infecções sistêmicas, como bacteremias ou pneumonias."
+    ]
+  },
+  {
+    "question": "Qual é a principal indicação da Fosfomicina intravenosa e que vantagem ela oferece em combinação com outros antimicrobianos?",
+    "ground_truth_answer": "A Fosfomicina intravenosa é uma opção de tratamento para infecções complicadas, incluindo aquelas causadas por patógenos multirresistentes (MDR). Uma vantagem importante é seu potencial de sinergia quando combinada com outros agentes, como carbapenêmicos ou aminoglicosídeos, além de possuir um baixo potencial para resistência cruzada.",
+    "ground_truth_contexts": [
+      "A Fosfomicina IV é um antibiótico de amplo espectro usado como terapia de resgate para infecções graves por bactérias multirresistentes, incluindo Enterobacterales produtoras de carbapenemase e VRE.",
+      "A Fosfomicina demonstra frequentemente sinergia in vitro com outros antibióticos, como beta-lactâmicos e aminoglicosídeos, e possui baixo risco de resistência cruzada com outras classes de antimicrobianos, tornando-a uma parceira valiosa em regimes de combinação."
+    ]
+  },
+  {
+    "question": "Qual o risco da coadministração de Linezolida com inibidores seletivos da recaptação de serotonina (ISRS) e qual o mecanismo envolvido?",
+    "ground_truth_answer": "A coadministração de Linezolida com ISRS aumenta o risco de síndrome serotoninérgica, uma condição potencialmente fatal. Isso ocorre porque a Linezolida é um inibidor fraco e não seletivo da monoamina oxidase (MAO), o que leva ao acúmulo de serotonina no sistema nervoso central.",
+    "ground_truth_contexts": [
+      "A Linezolida é um inibidor reversível e não seletivo da monoamina oxidase (MAO). Portanto, a administração concomitante com agentes serotoninérgicos, como os ISRS, deve ser evitada ou realizada com monitoramento rigoroso.",
+      "A interação entre a Linezolida e agentes serotoninérgicos pode precipitar a síndrome serotoninérgica, caracterizada por alterações no estado mental, instabilidade autonômica e anormalidades neuromusculares."
+    ]
+  },
+  {
+    "question": "Qual a principal diferença de espectro entre a Ciprofloxacina e a Levofloxacina, especialmente no contexto de infecções respiratórias?",
+    "ground_truth_answer": "A principal diferença é que a Levofloxacina possui melhor atividade contra Streptococcus pneumoniae, um patógeno comum em infecções respiratórias, sendo por isso considerada uma 'quinolona respiratória'. A Ciprofloxacina tem atividade limitada contra S. pneumoniae, mas possui maior potência contra Pseudomonas aeruginosa.",
+    "ground_truth_contexts": [
+      "A Levofloxacina e a Moxifloxacina são frequentemente chamadas de 'quinolonas respiratórias' devido à sua atividade aprimorada contra Streptococcus pneumoniae em comparação com a Ciprofloxacina.",
+      "Enquanto a Levofloxacina oferece cobertura para patógenos respiratórios típicos e atípicos, a Ciprofloxacina é mais potente contra Pseudomonas aeruginosa, sendo preferida para infecções onde este patógeno é suspeito."
+    ]
+  },
+  {
+    "question": "O que é a 'Síndrome do Homem Vermelho' associada à Vancomicina e como ela pode ser prevenida ou manejada?",
+    "ground_truth_answer": "A 'Síndrome do Homem Vermelho' é uma reação de hipersensibilidade não mediada por IgE, caracterizada por eritema, prurido e rubor na face, pescoço e parte superior do tronco, causada pela infusão rápida de Vancomicina. Para prevenir, o medicamento deve ser infundido lentamente, durante pelo menos 60 minutos. O manejo inclui a interrupção temporária da infusão e a administração de anti-histamínicos.",
+    "ground_truth_contexts": [
+      "A infusão rápida de vancomicina pode levar à liberação de histamina, resultando na 'Síndrome do Homem Vermelho' (ou Red Man Syndrome), uma reação anafilactoide.",
+      "A prevenção desta síndrome é feita garantindo uma taxa de infusão lenta, tipicamente não excedendo 10 mg/minuto ou administrando a dose total ao longo de 60 a 120 minutos. Se a reação ocorrer, a infusão deve ser interrompida e podem ser administrados anti-histamínicos."
+    ]
+  },
+  {
+    "question": "Qual é a recomendação para o ajuste de dose da Amicacina em um paciente com insuficiência renal e qual parâmetro é usado para guiar esse ajuste?",
+    "ground_truth_answer": "Em pacientes com insuficiência renal, a dose de Amicacina deve ser ajustada. A abordagem mais comum é manter a dose padrão de 15 mg/kg e aumentar o intervalo entre as doses com base no clearance de creatinina (CrCl) do paciente. O monitoramento dos níveis séricos (pico e vale) é essencial para guiar os ajustes finos e garantir segurança.",
+    "ground_truth_contexts": [
+      "Para pacientes com função renal comprometida, o intervalo de administração da Amicacina deve ser estendido. Uma prática comum é usar o clearance de creatinina para estimar o intervalo apropriado.",
+      "O ajuste de dose de aminoglicosídeos em insuficiência renal é crucial para evitar acúmulo e toxicidade. O monitoramento terapêutico de drogas (TDM) é a ferramenta padrão-ouro para individualizar a terapia."
+    ]
+  },
+  {
+    "question": "Por que a Tigeciclina não é recomendada para o tratamento de infecções da corrente sanguínea (bacteremia)?",
+    "ground_truth_answer": "A Tigeciclina não é recomendada para bacteremias porque ela passa por uma rápida e extensa distribuição para os tecidos, resultando em concentrações séricas muito baixas. Essas baixas concentrações no sangue são insuficientes para erradicar eficazmente os patógenos da corrente sanguínea.",
+    "ground_truth_contexts": [
+      "A Tigeciclina é caracterizada por um grande volume de distribuição, o que significa que o fármaco se concentra nos tecidos em detrimento do compartimento intravascular.",
+      "Devido às baixas concentrações séricas alcançadas, a Tigeciclina demonstrou piores desfechos em pacientes com bacteremia, e seu uso para esta indicação deve ser evitado."
+    ]
+  },
+  {
+    "question": "Qual a cobertura esperada da Cefepima e em que cenário clínico ela é superior à Ceftriaxona?",
+    "ground_truth_answer": "A Cefepima, uma cefalosporina de quarta geração, possui um espectro mais amplo que a Ceftriaxona, mantendo boa cobertura para Gram-negativos e adicionando atividade confiável contra Pseudomonas aeruginosa. Ela é superior à Ceftriaxona em cenários de infecção hospitalar ou em pacientes com risco para Pseudomonas, como na pneumonia associada à ventilação mecânica.",
+    "ground_truth_contexts": [
+      "A Cefepima expande o espectro das cefalosporinas de terceira geração para incluir atividade antipseudomonal robusta, além de cobrir Enterobacterales produtoras de AmpC.",
+      "Em infecções nosocomiais, especialmente em unidades de terapia intensiva onde Pseudomonas aeruginosa é um patógeno prevalente, a Cefepima é uma escolha empírica mais apropriada do que a Ceftriaxona."
+    ]
+  },
+  {
+    "question": "Descreva o mecanismo de ação da Daptomicina e qual íon é essencial para sua atividade.",
+    "ground_truth_answer": "A Daptomicina exerce sua atividade bactericida ligando-se às membranas celulares das bactérias Gram-positivas de uma maneira dependente de cálcio. Essa ligação causa uma rápida despolarização da membrana, inibindo a síntese de proteínas, DNA e RNA, o que leva à morte celular.",
+    "ground_truth_contexts": [
+      "A Daptomicina é um lipopeptídeo cíclico que se insere na membrana citoplasmática bacteriana.",
+      "Sua ação é dependente da presença de íons de cálcio e resulta na despolarização do potencial de membrana, levando a uma rápida morte celular bactericida."
+    ]
+  },
+  {
+    "question": "Qual é a principal preocupação de toxicidade com o uso da Daptomicina e que tipo de monitoramento é necessário?",
+    "ground_truth_answer": "A principal preocupação de toxicidade com a Daptomicina é a miopatia, que pode se manifestar como dor muscular e fraqueza. É essencial monitorar semanalmente os níveis de creatina fosfoquinase (CPK) nos pacientes para detectar toxicidade muscular precocemente.",
+    "ground_truth_contexts": [
+      "A toxicidade muscular esquelética, incluindo miopatia e rabdomiólise, é um efeito adverso conhecido da Daptomicina.",
+      "O monitoramento regular dos níveis séricos de creatina fosfoquinase (CPK) é recomendado, especialmente em pacientes recebendo terapia prolongada ou com insuficiência renal."
+    ]
+  },
+  {
+    "question": "Para o tratamento de uma infecção urinária não complicada, por que a Ciprofloxacina não é mais considerada uma terapia de primeira linha na maioria das diretrizes?",
+    "ground_truth_answer": "A Ciprofloxacina não é mais a primeira linha para cistites não complicadas devido às crescentes taxas de resistência de Escherichia coli, o principal patógeno causador. Além disso, a preocupação com os 'danos colaterais', como o desenvolvimento de resistência em outras bactérias e os efeitos adversos das fluoroquinolonas, levou à recomendação de usar antibióticos de espectro mais estreito.",
+    "ground_truth_contexts": [
+      "O aumento global da resistência de Escherichia coli às fluoroquinolonas tornou seu uso empírico para cistites não complicadas problemático em muitas regiões.",
+      "As diretrizes de tratamento de infecção do trato urinário (ITU) priorizam agentes como Nitrofurantoína e Fosfomicina para cistites simples, a fim de preservar a eficácia das fluoroquinolonas para infecções mais graves e minimizar os danos colaterais."
+    ]
+  },
+  {
+    "question": "Qual o papel da Azitromicina no tratamento da pneumonia adquirida na comunidade (PAC) e contra que tipo de patógenos ela é primariamente direcionada nesse cenário?",
+    "ground_truth_answer": "No tratamento da PAC, a Azitromicina é geralmente usada em combinação com um beta-lactâmico (como Ceftriaxona). Seu papel principal é fornecer cobertura para 'patógenos atípicos', como Legionella pneumophila, Mycoplasma pneumoniae e Chlamydophila pneumoniae, que não são cobertos pelos beta-lactâmicos.",
+    "ground_truth_contexts": [
+      "Para pacientes hospitalizados com pneumonia adquirida na comunidade (PAC), a terapia combinada de um beta-lactâmico com um macrolídeo é um regime recomendado.",
+      "Os macrolídeos, como a Azitromicina, são adicionados para garantir a cobertura de patógenos atípicos (Legionella, Mycoplasma, Chlamydophila), que são uma causa comum de PAC."
+    ]
+  },
+  {
+    "question": "Explique o conceito de antibioticoterapia de 'de-escalonamento' e por que é um princípio central do stewardship de antimicrobianos.",
+    "ground_truth_answer": "O de-escalonamento é a prática de substituir um regime antimicrobiano empírico de amplo espectro inicial por um de espectro mais estreito ou interromper a terapia combinada. Isso é feito assim que os resultados da cultura e dos testes de sensibilidade estão disponíveis. É um princípio central do stewardship para reduzir a pressão seletiva, minimizar o risco de desenvolvimento de resistência e diminuir a toxicidade e os custos.",
+    "ground_truth_contexts": [
+      "Um dos pilares do stewardship de antimicrobianos é o de-escalonamento da terapia. Isso envolve ajustar o tratamento empírico inicial para o patógeno identificado com o antibiótico de espectro mais estreito possível.",
+      "O de-escalonamento deve ocorrer entre 48-72 horas, após a obtenção de dados microbiológicos, e está associado à redução da resistência bacteriana e de efeitos adversos."
+    ]
+  },
+  {
+    "question": "Qual é a dose recomendada de Ceftriaxona para o tratamento de meningite bacteriana em adultos e por que essa dose é mais alta do que a usada para outras infecções?",
+    "ground_truth_answer": "Para meningite bacteriana em adultos, a dose recomendada de Ceftriaxona é de 2 gramas por via intravenosa a cada 12 horas. Doses mais altas são necessárias para garantir uma penetração adequada através da barreira hematoencefálica e atingir concentrações bactericidas no líquido cefalorraquidiano.",
+    "ground_truth_contexts": [
+      "A dose usual de Ceftriaxona para adultos é de 1-2 g uma vez ao dia, por via intravenosa ou intramuscular. Em infecções graves ou causadas por organismos menos suscetíveis, a dose pode ser aumentada para 4 g diários, divididos em duas administrações.",
+      "O tratamento de infecções do sistema nervoso central, como a meningite, requer doses mais elevadas de antimicrobianos para superar a penetração limitada pela barreira hematoencefálica. Para Ceftriaxona, a dose para meningite é de 2g IV a cada 12h."
+    ]
+  },
+  {
+    "question": "Quais são os principais riscos associados ao uso de fluoroquinolonas, como a Levofloxacina, especialmente em populações de idosos?",
+    "ground_truth_answer": "Os principais riscos incluem efeitos no sistema nervoso central (confusão, delírio), prolongamento do intervalo QT no eletrocardiograma (risco de arritmias) e, notavelmente, tendinite e ruptura de tendão, sendo o tendão de Aquiles o mais afetado. Esses riscos são significativamente maiores na população idosa.",
+    "ground_truth_contexts": [
+      "O uso de Ciprofloxacina deve ser evitado em pacientes com histórico de miastenia gravis, pois pode exacerbar a fraqueza muscular. Além disso, está associada a um risco aumentado de tendinite e ruptura de tendão, especialmente em idosos e em pacientes que utilizam corticosteroides concomitantemente.",
+      "As fluoroquinolonas estão associadas a uma série de efeitos adversos, incluindo efeitos neuropsiquiátricos e o potencial de prolongar o intervalo QT, exigindo cautela em pacientes com fatores de risco cardíaco."
+    ]
+  },
+  {
+    "question": "Descreva a posologia de dose única da Fosfomicina trometamol oral e sua principal indicação clínica.",
+    "ground_truth_answer": "A Fosfomicina trometamol oral é administrada como uma dose única de 3 gramas, dissolvida em água. Sua principal e única indicação clínica aprovada na maioria dos países é o tratamento da cistite aguda não complicada em mulheres.",
+    "ground_truth_contexts": [
+      "A formulação oral de Fosfomicina trometamol é indicada para o tratamento de infecções do trato urinário inferior não complicadas (cistite aguda).",
+      "A dosagem para cistite aguda em mulheres adultas é um único sachê de 3 gramas de fosfomicina."
+    ]
+  },
+  {
+    "question": "Por que a Nitrofurantoína é eficaz para cistite mas não para pielonefrite?",
+    "ground_truth_answer": "A Nitrofurantoína é eficaz para cistite porque atinge altas concentrações na urina, exercendo seu efeito localmente na bexiga. No entanto, ela não atinge níveis terapêuticos adequados no sangue ou no tecido renal, tornando-a ineficaz para o tratamento de infecções renais mais profundas, como a pielonefrite.",
+    "ground_truth_contexts": [
+      "A Nitrofurantoína é rapidamente excretada na urina, onde atinge altas concentrações, tornando-a uma excelente opção para cistite.",
+      "Este fármaco não deve ser usado para tratar infecções sistêmicas ou do trato urinário superior, como a pielonefrite, devido às concentrações séricas e teciduais sub-terapêuticas."
+    ]
+  },
+  {
+    "question": "Qual a principal vantagem da posologia de dose única diária dos aminoglicosídeos (amikacina, gentamicina) em comparação com a administração em múltiplas doses diárias?",
+    "ground_truth_answer": "A principal vantagem da posologia de dose única diária (ou de intervalo estendido) é a otimização da atividade bactericida, que é dependente da concentração (Cmax/MIC). Além disso, essa abordagem está associada a um menor risco de nefrotoxicidade, pois permite um período livre de droga mais longo, durante o qual as células tubulares renais podem se recuperar.",
+    "ground_truth_contexts": [
+      "Os aminoglicosídeos exibem uma morte bacteriana dependente da concentração e um efeito pós-antibiótico prolongado, o que suporta a administração em dose única diária para maximizar a eficácia.",
+      "A administração de aminoglicosídeos em intervalo estendido demonstrou ter um perfil de segurança renal mais favorável em comparação com a dosagem tradicional de múltiplas doses diárias."
+    ]
+  },
+  {
+    "question": "Qual é a definição de um patógeno 'MDR' (Multidrug-Resistant) e por que seu manejo é um desafio?",
+    "ground_truth_answer": "Um patógeno MDR é definido como um microrganismo que adquiriu resistência a pelo menos um agente em três ou mais categorias de antimicrobianos. O manejo é um desafio porque as opções de tratamento são severamente limitadas, muitas vezes forçando o uso de agentes mais tóxicos, menos eficazes ou mais caros, o que resulta em piores desfechos para os pacientes.",
+    "ground_truth_contexts": [
+      "A resistência a múltiplos fármacos (MDR) é definida pela não suscetibilidade a pelo menos um agente em três ou mais classes de antimicrobianos relevantes para a espécie isolada.",
+      "Infecções causadas por organismos MDR estão associadas a um aumento da mortalidade, maior tempo de internação hospitalar e custos de saúde mais elevados devido à necessidade de terapias de resgate e tratamento de complicações."
+    ]
+  },
+  {
+    "question": "Qual a duração de tratamento recomendada para uma bacteremia não complicada por Staphylococcus aureus e que fator pode alterar essa duração?",
+    "ground_truth_answer": "Para uma bacteremia não complicada por Staphylococcus aureus, a duração mínima recomendada do tratamento intravenoso é de 14 dias. A duração pode ser estendida se houver complicações, como endocardite, osteomielite, ou se o paciente permanecer febril ou com hemoculturas positivas após o início da terapia adequada.",
+    "ground_truth_contexts": [
+      "O tratamento da bacteremia por S. aureus (BSA) requer um mínimo de 2 semanas de terapia antimicrobiana intravenosa.",
+      "A duração do tratamento para BSA deve ser prolongada para 4 a 6 semanas na presença de infecção complicada, como endocardite infecciosa, ou implantes protéticos."
+    ]
+  },
+  {
+    "question": "Por que o Metronidazol é eficaz contra bactérias anaeróbias e protozoários, mas ineficaz contra bactérias aeróbias?",
+    "ground_truth_answer": "O Metronidazol é um pró-fármaco que precisa ser ativado (reduzido) para se tornar citotóxico. Esse processo de ativação só ocorre eficientemente em ambientes de baixo potencial de oxirredução, característicos de bactérias anaeróbias e alguns protozoários. Bactérias aeróbias não possuem o sistema enzimático necessário para ativar o Metronidazol, tornando-o ineficaz contra elas.",
+    "ground_truth_contexts": [
+      "O Metronidazol requer a redução de seu grupo nitro para exercer sua atividade. Este processo é mediado por proteínas de transporte de elétrons com baixo potencial redox, como a ferredoxina.",
+      "Como as bactérias aeróbias e anaeróbias facultativas possuem um alto potencial redox, elas são incapazes de reduzir o Metronidazol, explicando sua seletividade para anaeróbios estritos."
+    ]
+  },
+  {
+    "question": "Qual é a indicação para a combinação de um beta-lactâmico com um inibidor da beta-lactamase, como a Amoxicilina-Clavulanato?",
+    "ground_truth_answer": "A combinação é indicada para infecções causadas por bactérias que produzem enzimas beta-lactamases, que de outra forma inativariam o antibiótico beta-lactâmico. O inibidor, como o clavulanato, se liga e inativa a beta-lactamase, protegendo a amoxicilina e restaurando sua atividade contra o patógeno.",
+    "ground_truth_contexts": [
+      "Muitas bactérias, como S. aureus, H. influenzae e E. coli, podem produzir beta-lactamases, enzimas que hidrolisam o anel beta-lactâmico dos antibióticos penicilânicos.",
+      "Inibidores da beta-lactamase, como o clavulanato e o tazobactam, são co-formulados com beta-lactâmicos para superar esse mecanismo de resistência e expandir seu espectro de atividade."
+    ]
+  },
+  {
+    "question": "Qual é a principal limitação do uso da Tigeciclina, relacionada aos seus efeitos adversos?",
+    "ground_truth_answer": "A principal limitação do uso da Tigeciclina é a alta incidência de efeitos adversos gastrointestinais, especialmente náuseas e vômitos intensos. Esses efeitos podem ser graves a ponto de exigir a interrupção do tratamento em uma proporção significativa de pacientes.",
+    "ground_truth_contexts": [
+      "O uso da Tigeciclina está frequentemente associado a uma alta frequência de náuseas e vômitos, que são os efeitos adversos mais comuns e limitantes da dose.",
+      "Em ensaios clínicos, as taxas de náuseas e vômitos com Tigeciclina foram significativamente mais altas em comparação com outros antibióticos, levando a taxas mais altas de descontinuação do fármaco."
+    ]
+  },
+  {
+    "question": "Em um paciente com pneumonia associada à ventilação mecânica (PAV) e alto risco para MRSA, qual seria um regime empírico intravenoso apropriado combinando dois fármacos?",
+    "ground_truth_answer": "Um regime empírico apropriado seria a combinação de um agente anti-pseudomonas, como a Cefepima ou o Meropenem, para cobrir os bacilos Gram-negativos hospitalares, associado a um agente com cobertura para MRSA, como a Vancomicina ou a Linezolida.",
+    "ground_truth_contexts": [
+      "O tratamento empírico da pneumonia associada à ventilação mecânica (PAV) deve incluir cobertura para Pseudomonas aeruginosa e outros bacilos Gram-negativos, utilizando agentes como Cefepima, Piperacilina-Tazobactam ou um carbapenêmico.",
+      "Se houver fatores de risco para Staphylococcus aureus resistente à meticilina (MRSA), como hospitalização recente ou uso de antibióticos IV, um agente anti-MRSA como a Vancomicina ou a Linezolida deve ser adicionado ao regime empírico."
+    ]
+  },
+  {
+    "question": "Como a presença de um biofilme impacta a eficácia da antibioticoterapia e que classe de fármaco é frequentemente recomendada para infecções associadas a biofilme?",
+    "ground_truth_answer": "A presença de um biofilme protege as bactérias da ação dos antimicrobianos, tornando as infecções, como as de cateteres ou próteses, muito difíceis de erradicar. A Rifampicina é frequentemente recomendada em combinação com outros agentes para tratar infecções estafilocócicas associadas a biofilmes, devido à sua capacidade de penetrar na matriz do biofilme e atuar sobre as bactérias em estado de baixo metabolismo.",
+    "ground_truth_contexts": [
+      "Biofilmes são comunidades de microrganismos envoltos em uma matriz polimérica que adere a superfícies, conferindo uma alta tolerância aos antibióticos e à resposta imune do hospedeiro.",
+      "A Rifampicina é um antibiótico chave no tratamento de infecções por Staphylococcus em dispositivos protéticos, devido à sua excelente penetração no biofilme. Deve sempre ser usada em combinação para prevenir o rápido desenvolvimento de resistência."
+    ]
+  },
+  {
+    "question": "Qual o ajuste de dose da Vancomicina necessário em um paciente em hemodiálise intermitente?",
+    "ground_truth_answer": "Em pacientes em hemodiálise intermitente, a Vancomicina é administrada com uma dose de ataque, geralmente de 20-25 mg/kg, seguida por doses de manutenção que são administradas após cada sessão de diálise. A dose exata de manutenção é guiada pela medição do nível sérico de vancomicina pré-diálise.",
+    "ground_truth_contexts": [
+      "A Vancomicina é removida de forma ineficiente pela hemodiálise convencional. O regime de dosagem em pacientes em diálise geralmente envolve uma dose de ataque seguida por doses suplementares após as sessões.",
+      "O monitoramento do nível de vale pré-diálise é essencial para garantir que os alvos terapêuticos sejam atingidos e para calcular a dose de manutenção necessária para o próximo ciclo."
+    ]
+  },
+  {
+    "question": "Qual o principal mecanismo de resistência à Colistina e por que sua disseminação via plasmídeos (mcr-1) é uma grande preocupação de saúde pública?",
+    "ground_truth_answer": "O principal mecanismo de resistência é a modificação do lipídio A no lipopolissacarídeo (LPS) da membrana externa da bactéria, o que reduz a afinidade de ligação da Colistina. A disseminação via plasmídeos (gene mcr-1) é uma grande preocupação porque permite a transferência horizontal rápida dessa resistência entre diferentes espécies de bactérias, como E. coli e Klebsiella, ameaçando a eficácia do último recurso terapêutico para infecções por superbactérias.",
+    "ground_truth_contexts": [
+      "A resistência à Colistina ocorre principalmente através da modificação do alvo LPS por adição de fosfoetanolamina, catalisada por enzimas cromossômicas ou plasmidiais.",
+      "O surgimento da resistência à colistina mediada por plasmídeo (gene mcr-1) representa uma ameaça global significativa, pois pode se disseminar rapidamente entre Enterobacterales e comprometer uma das últimas linhas de defesa contra infecções por Gram-negativos multirresistentes."
+    ]
+  },
+  {
+    "question": "Compare o espectro anaeróbio do Metronidazol e da Clindamicina.",
+    "ground_truth_answer": "Ambos possuem excelente atividade contra a maioria das bactérias anaeróbias. O Metronidazol é superior para anaeróbios Gram-negativos, como o grupo Bacteroides fragilis, e é o agente de escolha para infecções abaixo do diafragma. A Clindamicina tem melhor cobertura para anaeróbios Gram-positivos, como Peptostreptococcus, e é preferida para infecções acima do diafragma, como abscessos pulmonares ou infecções odontogênicas.",
+    "ground_truth_contexts": [
+      "O Metronidazol oferece uma cobertura excepcional para anaeróbios Gram-negativos e é altamente eficaz para infecções intra-abdominais.",
+      "A Clindamicina é ativa contra muitos anaeróbios, particularmente os Gram-positivos, e tem boa penetração no osso e tecidos moles, sendo útil em infecções de pele, partes moles e da cavidade oral."
+    ]
+  },
+  {
+    "question": "Por que a duração do tratamento para osteomielite é tipicamente longa (4-6 semanas) e por que a terapia intravenosa é frequentemente necessária no início?",
+    "ground_truth_answer": "A duração do tratamento é longa devido à dificuldade dos antibióticos em penetrar no tecido ósseo, que é pouco vascularizado, e pela presença frequente de biofilmes. A terapia intravenosa inicial é necessária para garantir altas concentrações do fármaco no local da infecção, maximizando a erradicação bacteriana antes de uma possível transição para a terapia oral.",
+    "ground_truth_contexts": [
+      "A erradicação da osteomielite requer um curso prolongado de antibioticoterapia, geralmente de 4 a 6 semanas, para garantir a esterilização do osso e prevenir a recidiva.",
+      "A fase inicial do tratamento geralmente envolve antibióticos intravenosos para atingir rapidamente concentrações bactericidas no tecido ósseo infectado, especialmente em casos de doença aguda ou bacteremia concomitante."
+    ]
+  },
+  {
+    "question": "Quais são as duas principais toxicidades que exigem monitoramento durante o uso de Polimixina B?",
+    "ground_truth_answer": "As duas principais toxicidades que exigem monitoramento rigoroso durante o uso de Polimixina B são a nefrotoxicidade e a neurotoxicidade. A nefrotoxicidade manifesta-se como um aumento da creatinina sérica, enquanto a neurotoxicidade pode incluir tontura, fraqueza e parestesias.",
+    "ground_truth_contexts": [
+      "As polimixinas, como a Colistina e a Polimixina B, são conhecidas por sua alta toxicidade, principalmente nefrotoxicidade e neurotoxicidade.",
+      "O monitoramento da função renal (creatinina, ureia) e a avaliação clínica de sintomas neurológicos são mandatórios durante todo o tratamento com Polimixina B para detectar toxicidade precocemente."
+    ]
+  },
+  {
+    "question": "Qual é a interação farmacocinética entre a Varfarina e o Sulfametoxazol-Trimetoprima e qual ajuste é necessário?",
+    "ground_truth_answer": "O Sulfametoxazol-Trimetoprima inibe significativamente o metabolismo da Varfarina (via CYP2C9), potencializando seu efeito anticoagulante e aumentando drasticamente o risco de sangramento. Ao iniciar o tratamento com o antibiótico em um paciente usando Varfarina, é crucial reduzir a dose da Varfarina e monitorar o INR (International Normalized Ratio) com muita frequência.",
+    "ground_truth_contexts": [
+      "Sulfametoxazol-Trimetoprima é um potente inibidor da isoenzima do citocromo P450 2C9 (CYP2C9), a principal via de metabolização da S-varfarina.",
+      "A coadministração desses dois fármacos pode levar a um aumento acentuado do INR e a episódios hemorrágicos graves. Recomenda-se um monitoramento intensivo do INR e um ajuste proativo da dose de varfarina."
+    ]
+  },
+  {
+    "question": "Qual é o papel do 'período de time-out do antibiótico' em programas de stewardship hospitalar?",
+    "ground_truth_answer": "O 'período de time-out do antibiótico' é uma pausa formal e obrigatória, geralmente entre 48 e 72 horas após o início de uma terapia antimicrobiana, para reavaliar o regime prescrito. Nesse momento, o médico deve revisar os dados clínicos e microbiológicos disponíveis para decidir se o antibiótico deve ser mantido, modificado (de-escalonado), ou interrompido. É uma estratégia para promover a prescrição racional e segura.",
+    "ground_truth_contexts": [
+      "O 'Antibiotic Time-out' é uma intervenção de stewardship que solicita uma reavaliação da antibioticoterapia em um ponto pré-especificado, tipicamente 48-72 horas após o início.",
+      "O objetivo do time-out é otimizar o tratamento, avaliando a necessidade contínua do antibiótico, a possibilidade de de-escalonamento para um agente de espectro mais estreito e a duração apropriada da terapia."
+    ]
+  },
+  {
+    "question": "Qual a principal diferença na via de eliminação entre a Ceftriaxona e a maioria das outras cefalosporinas, e qual a implicação clínica disso?",
+    "ground_truth_answer": "A principal diferença é que a Ceftriaxona possui uma via de eliminação dupla, sendo excretada tanto pelos rins quanto pela bile. A maioria das outras cefalosporinas tem eliminação quase que exclusivamente renal. A implicação clínica é que a Ceftriaxona geralmente não requer ajuste de dose em pacientes com insuficiência renal, a menos que seja grave e concomitante a uma disfunção hepática.",
+    "ground_truth_contexts": [
+      "Ao contrário de muitas outras cefalosporinas, a Ceftriaxona é eliminada por vias renais e biliares em proporções aproximadamente iguais.",
+      "Devido à sua via de eliminação dupla, o ajuste de dose da Ceftriaxona geralmente não é necessário em pacientes com insuficiência renal ou hepática isoladamente."
+    ]
+  },
+  {
+    "question": "Descreva o espectro de ação do Meropenem, incluindo sua atividade contra anaeróbios e Pseudomonas, e identifique um patógeno Gram-positivo resistente que ele não cobre.",
+    "ground_truth_answer": "O Meropenem é um carbapenêmico de amplo espectro com excelente atividade contra a maioria das bactérias Gram-positivas, Gram-negativas (incluindo Pseudomonas aeruginosa) e anaeróbias. Apesar de seu amplo espectro, ele não possui atividade clínica confiável contra Staphylococcus aureus resistente à meticilina (MRSA).",
+    "ground_truth_contexts": [
+      "O Meropenem possui um dos espectros mais amplos entre os antibióticos, cobrindo a maioria dos patógenos clinicamente importantes, incluindo bactérias anaeróbias e P. aeruginosa.",
+      "Como outros carbapenêmicos, o Meropenem não é ativo contra MRSA, Enterococcus faecium, e alguns patógenos intrinsecamente resistentes como Stenotrophomonas maltophilia."
+    ]
+  },
+  {
+    "question": "Qual é a definição de Terapia Antimicrobiana Empírica e em que ela se baseia?",
+    "ground_truth_answer": "A Terapia Antimicrobiana Empírica é a administração de antibióticos iniciada com base em uma suspeita clínica de infecção bacteriana, antes que o patógeno causador seja identificado e seus testes de sensibilidade estejam disponíveis. A escolha do agente baseia-se na síndrome clínica (ex: pneumonia, meningite), nos patógenos mais prováveis para essa síndrome e nos padrões de resistência locais.",
+    "ground_truth_contexts": [
+      "Terapia empírica refere-se ao tratamento iniciado com base na experiência clínica e no conhecimento dos patógenos mais prováveis de causar uma determinada infecção.",
+      "A seleção de um regime empírico adequado depende de fatores do paciente (idade, comorbidades), do local da infecção e da epidemiologia local da resistência microbiana."
+    ]
+  },
+  {
+    "question": "Por que o uso de Clindamicina está associado a um risco elevado de infecção por Clostridioides difficile?",
+    "ground_truth_answer": "A Clindamicina está associada a um alto risco de colite por C. difficile porque ela suprime fortemente a flora bacteriana anaeróbia normal do intestino. Essa disrupção permite que o C. difficile, que é intrinsecamente resistente à Clindamicina, prolifere sem competição e produza toxinas que causam a doença.",
+    "ground_truth_contexts": [
+      "O uso de Clindamicina é um fator de risco bem estabelecido para o desenvolvimento de diarreia e colite associadas ao Clostridioides difficile (CDAD).",
+      "O mecanismo envolve a profunda alteração da microbiota intestinal normal, especialmente a supressão de anaeróbios protetores, o que permite a superpopulação de C. difficile."
+    ]
+  },
+  {
+    "question": "Qual o regime de dose de ataque e de manutenção da Vancomicina intravenosa para um adulto com função renal normal?",
+    "ground_truth_answer": "Para um adulto com função renal normal, a Vancomicina intravenosa deve ser iniciada com uma dose de ataque baseada no peso real, de 25-30 mg/kg, para atingir rapidamente os níveis terapêuticos. A dose de manutenção é de 15-20 mg/kg a cada 8 a 12 horas, ajustada para manter o vale sérico no alvo terapêutico.",
+    "ground_truth_contexts": [
+      "A dosagem de Vancomicina em adultos deve ser baseada no peso, com uma dose de ataque de 25-30 mg/kg, seguida por uma dose de manutenção de 15-20 mg/kg a cada 8-12 horas, ajustada de acordo com a função renal.",
+      "Uma dose de ataque é recomendada para pacientes gravemente enfermos para garantir que as concentrações terapêuticas sejam alcançadas prontamente."
+    ]
+  },
+  {
+    "question": "Quando se deve suspeitar de neurotoxicidade induzida por Cefepima e quais são os fatores de risco?",
+    "ground_truth_answer": "A neurotoxicidade induzida por Cefepima deve ser suspeitada em pacientes que desenvolvem um estado confusional agudo, mioclonia, ou status epilepticus não convulsivo durante o tratamento. Os principais fatores de risco são a insuficiência renal, dosagem inadequada para a função renal e idade avançada.",
+    "ground_truth_contexts": [
+      "A Cefepima está associada a um risco de neurotoxicidade, que pode se manifestar como encefalopatia, mioclonia, e convulsões.",
+      "A toxicidade é mais comum em pacientes com disfunção renal nos quais a dose não foi adequadamente ajustada, levando ao acúmulo do fármaco."
+    ]
+  },
+  {
+    "question": "Explique o conceito de 'efeito pós-antibiótico' (EPA) e como ele influencia a dosagem dos aminoglicosídeos.",
+    "ground_truth_answer": "O efeito pós-antibiótico (EPA) é a supressão contínua do crescimento bacteriano que persiste mesmo depois que a concentração do antibiótico cai abaixo da concentração inibitória mínima (CIM). Os aminoglicosídeos possuem um EPA prolongado contra bacilos Gram-negativos. Isso, combinado com sua morte dependente de concentração, permite a administração em doses únicas diárias mais elevadas, maximizando a eficácia e minimizando a toxicidade, pois o EPA cobre o período em que os níveis do fármaco estão baixos.",
+    "ground_truth_contexts": [
+      "O efeito pós-antibiótico (EPA) é a supressão persistente do crescimento bacteriano após a exposição a um antimicrobiano.",
+      "Aminoglicosídeos e fluoroquinolonas exibem um EPA prolongado, o que é uma das razões farmacodinâmicas que apoiam regimes de dosagem de intervalo estendido."
+    ]
+  }
+]
